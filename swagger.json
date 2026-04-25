@@ -1102,7 +1102,7 @@
       "url": "https://www.apache.org/licenses/LICENSE-2.0"
     },
     "title": "SMSGate API",
-    "version": "build-16"
+    "version": "build-17"
   },
   "openapi": "3.0.1",
   "paths": {
